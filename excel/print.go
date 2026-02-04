@@ -2,7 +2,7 @@ package excel
 
 import (
 	"errors"
-	page_size "exel2pdfPos/page-size"
+	page_size "github.com/Gstrl/excel-print-layout/page-size"
 	"math"
 	"strings"
 )

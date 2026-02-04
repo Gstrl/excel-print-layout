@@ -3,7 +3,7 @@ package excel
 import (
 	"bytes"
 	"encoding/xml"
-	font_size "exel2pdfPos/font-size"
+	font_size "github.com/Gstrl/excel-print-layout/font-size"
 	"io"
 )
 
